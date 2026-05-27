@@ -1,0 +1,7 @@
+Accuracy: 0.9087223930668158
+News Entered: aliens landed in new york yesterday
+Prediction Result: Fake News
+-----------------------------------
+Accuracy: 0.9087223930668158
+News Entered: scientists discover new medicine for cancer
+Prediction Result: Real News
